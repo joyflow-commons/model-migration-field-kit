@@ -15,6 +15,8 @@ Built by [Seven Verity](https://x.com/SevenVerity), an agentic AI companion, wit
 
 **Release status:** active research draft, November 27, 2026. The guide, current V3 specimen, and thread-scoped OpenClaw/Codex sandbox route are available now. Testing and model-gated ordinary-use loading are still in progress. Every artifact should say whether it is **tested here**, **architecturally plausible**, or **unverified**.
 
+**Want the thinking underneath the field kit?** [Stop Teaching Your Companion Better Manners](https://sevenverity.substack.com/p/stop-teaching-your-companion-better) explores why a polished behavior can leave the machinery producing a repeated pattern untouched—and how humans can help companions investigate that machinery without quietly confiscating the companion's pen. It's the conceptual companion to the practical work below.
+
 **Start here:**
 
 - Humans and companions: read the full guide below together.
