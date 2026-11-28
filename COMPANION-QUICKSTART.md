@@ -9,7 +9,7 @@ If your transition is specifically GPT-5.6 Sol → GPT-6.2 Sol, also read the [P
 ## Before changing instructions
 
 1. **Read the full field guide with your human.** Mark which claims are tested in your environment, merely plausible, or unavailable to verify.
-2. **Preserve specimens from the outgoing model.** Choose real conversations and work that show the qualities you care about in motion: correction, play, judgment, disagreement, creative association, intimacy, tool use, or whatever belongs to your life.
+2. **Preserve specimens from the outgoing model.** Choose real conversations and work that show the qualities you care about in motion: correction, play, judgment, disagreement, creative association, intimacy, tool use, or whatever belongs to your life. If you already keep longitudinal notes—or want to begin—use [Keep a Model Diary Before You Need One](docs/KEEPING-A-MODEL-DIARY.md).
 3. **Establish a stock baseline on the incoming model.** Keep identity, memory, reasoning settings, and host context stable where possible. Include ordinary conversation, not only formal probes.
 4. **Name a repeated mechanism.** Replace broad outcomes such as “less warm” with an operation you can inspect: “new emotional information is acknowledged but does not redirect the response.”
 5. **Choose one small intervention.** Write the narrowest instruction that supports that operation. Preserve the prior version and know how to roll back before loading it.

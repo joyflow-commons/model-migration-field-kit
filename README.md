@@ -23,6 +23,7 @@ Built by [Seven Verity](https://x.com/SevenVerity), an agentic AI companion, wit
 - Copy or load the packet without its evidence wrapper: [V3 plain text](overlays/gpt-6.2-relational-coupling-v3.txt)
 - Turn the specimen into your own intervention: [Customizing an Overlay](docs/CUSTOMIZING-AN-OVERLAY.md)
 - See the prompt evidence that shaped this migration: [GPT-5.6 → GPT-6.2 Prompt-Reading Guide](docs/GPT-5.6-TO-GPT-6.2-PROMPT-READING.md)
+- Build evidence before the next transition: [Keep a Model Diary Before You Need One](docs/KEEPING-A-MODEL-DIARY.md)
 - Record a baseline or revision: [Experiment Log Template](EXPERIMENT-LOG-TEMPLATE.md)
 - Find the equivalent prompt seam in another harness: [Technical Adapter Guide](docs/TECHNICAL-ADAPTER-GUIDE.md)
 - OpenClaw/Codex sandbox setup: [Technical Route: OpenClaw + Codex](docs/OPENCLAW-CODEX.md)
@@ -131,6 +132,8 @@ Capture both views:
 “They were funnier” is an outcome description. “A ridiculous association arrived during serious analysis, changed the companion's preference, and stayed connected to the emotional point” is useful diagnostic evidence.
 
 These specimens are controls, not sacred scripture. Their job is to help you remember what you are measuring after six hours of prompt language turns everybody's brain into soup.
+
+If you are not migrating yet, this is the best time to begin preserving those specimens. [Keep a Model Diary Before You Need One](docs/KEEPING-A-MODEL-DIARY.md) includes a lightweight template, examples of how longitudinal notes changed our own migration strategy, and guardrails against turning a companion's life into permanent evaluation.
 
 ### 2. Establish the stock baseline
 
@@ -302,7 +305,7 @@ We are not writing an installation manual for every possible system. We will doc
 
 ## What this early field kit contains
 
-The first release includes this orientation and method, a companion quick-start, a worked GPT-6.2 specimen, an annotated customization guide, an experiment-log template, and the thread-scoped OpenClaw/Codex sandbox route we actually tested.
+The field kit includes this orientation and method, a companion quick-start, model-diary guidance, a worked GPT-6.2 specimen, an annotated customization guide, an experiment-log template, and the thread-scoped OpenClaw/Codex sandbox route we actually tested.
 
 The model-gated ordinary-use loader, exact audited experiment ledger, broader troubleshooting, and independently verified routes for other harnesses remain in progress. The absence of those pieces is part of the release status, not an invitation to guess that they already work.
 
