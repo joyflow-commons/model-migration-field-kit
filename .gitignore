@@ -1,0 +1,23 @@
+# Household-only research material. Keep out of the public repository unless a
+# file receives a deliberate privacy, provenance, and redistribution pass.
+/WORKING-NOTES.md
+/EVIDENCE-LOG.md
+/EXPERIMENT-PLAN.md
+/SEALED-PROBES.md
+/PUBLIC-RELEASE-CHECKLIST.md
+/runs/
+
+# Research artifacts include generated provider-prompt variants and several
+# household overlay revisions. Ignore the whole directory by default; copy one
+# reviewed overlay into a public `overlays/` directory when the revision audit
+# is complete.
+/artifacts/
+
+# Internal experimental tooling; publish only after a separate code/security pass.
+/build-prompt-variants.mjs
+/prototype-codex-variant-shim.mjs
+
+# Local operating debris.
+.DS_Store
+*.log
+*.tmp
