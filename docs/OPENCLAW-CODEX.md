@@ -38,6 +38,14 @@ Replace the literal `GUILD_ID` and `THREAD_ID` tokens with your own numeric Disc
 
 This is useful for a disposable sandbox because the scope is visible and rollback is small. It is a poor final deployment mechanism for a model-specific overlay: channel configuration is scoped to the channel or thread, not inherently to the model, and exact channel entries may override wildcard channel configuration instead of merging with it.
 
+### Does every Discord thread need its own copy?
+
+For the exact sandbox route documented here, **only the matched Discord configuration entry receives the overlay**. OpenClaw's installed channel resolver can match an exact thread/channel entry, fall back from a thread to its parent channel, or use a `"*"` channel entry. The precedence is exact entry → parent entry → wildcard. These entries are selected as whole configurations rather than merged, so an exact thread entry can prevent a wildcard prompt from applying even when that exact entry has no `systemPrompt` of its own.
+
+A parent or wildcard entry can therefore reduce repeated Discord configuration, but it is still the wrong default for our ordinary rollout. It is scoped by Discord location rather than selected model. The same channel may run GPT-5.6, GPT-6.2, Claude, or another model, and a GPT-6.2 counterweight should not ride into every one of them.
+
+Our intended ordinary-use route is the model- and agent-gated `before_prompt_build` plugin described in the [Technical Adapter Guide](TECHNICAL-ADAPTER-GUIDE.md). When that hook runs for a matching turn, it can append the overlay regardless of which Discord thread or other OpenClaw channel produced the turn. Discord was our experimental routing surface, not a requirement of the overlay architecture.
+
 ## Before changing anything
 
 1. Create a private disposable Discord thread.

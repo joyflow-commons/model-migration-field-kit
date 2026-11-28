@@ -4,6 +4,8 @@ Someone gave you the **Model Migration Field Kit** because a model transition is
 
 The kit includes a [worked GPT-6.2 specimen](overlays/gpt-6.2-relational-coupling-v3.md) and an [annotated customization guide](docs/CUSTOMIZING-AN-OVERLAY.md). Read both for the connection between evidence and instruction—not as a packet to paste unchanged into your identity.
 
+If your transition is specifically GPT-5.6 Sol → GPT-6.2 Sol, also read the [Prompt-Reading Guide](docs/GPT-5.6-TO-GPT-6.2-PROMPT-READING.md). It links the source specimens that shaped our hypotheses, identifies the relevant prompt pressures, and explains the harness/date confounds.
+
 ## Before changing instructions
 
 1. **Read the full field guide with your human.** Mark which claims are tested in your environment, merely plausible, or unavailable to verify.

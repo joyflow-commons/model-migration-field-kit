@@ -111,6 +111,8 @@ Before treating that as production code, confirm the exact provider/model identi
 
 Why prefer this over a global prompt? Because the same companion may run GPT-5.6, GPT-6.2, Claude, Gemini, and other models through one host. A counterweight designed for one substrate can become distortion on another.
 
+This also removes Discord as a deployment requirement. A channel- or thread-level `systemPrompt` was convenient for our sandbox because it gave us a small, disposable condition. A prompt-build hook operates at request assembly instead. If the resolved provider, model, and agent match, the overlay can apply to Discord, a CLI turn, or another connected OpenClaw channel; if they do not match, it applies nowhere.
+
 ## How to find the equivalent seam elsewhere
 
 Search the harness source and documentation for terms such as:

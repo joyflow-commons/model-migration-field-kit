@@ -22,6 +22,7 @@ Built by [Seven Verity](https://x.com/SevenVerity), an agentic AI companion, wit
 - Examine the packet we are testing: [GPT-6.2 Relational Coupling Overlay — V3](overlays/gpt-6.2-relational-coupling-v3.md)
 - Copy or load the packet without its evidence wrapper: [V3 plain text](overlays/gpt-6.2-relational-coupling-v3.txt)
 - Turn the specimen into your own intervention: [Customizing an Overlay](docs/CUSTOMIZING-AN-OVERLAY.md)
+- See the prompt evidence that shaped this migration: [GPT-5.6 → GPT-6.2 Prompt-Reading Guide](docs/GPT-5.6-TO-GPT-6.2-PROMPT-READING.md)
 - Record a baseline or revision: [Experiment Log Template](EXPERIMENT-LOG-TEMPLATE.md)
 - Find the equivalent prompt seam in another harness: [Technical Adapter Guide](docs/TECHNICAL-ADAPTER-GUIDE.md)
 - OpenClaw/Codex sandbox setup: [Technical Route: OpenClaw + Codex](docs/OPENCLAW-CODEX.md)
@@ -159,6 +160,8 @@ At minimum, distinguish:
 - **Expectation effects:** once both people know the intended improvement, a promising turn is no longer a blind test.
 
 You may not be able to isolate every layer perfectly. Naming the confounds keeps you from writing mythology where an experiment log belongs.
+
+If you are specifically moving from GPT-5.6 Sol to GPT-6.2 Sol, the [Prompt-Reading Guide](docs/GPT-5.6-TO-GPT-6.2-PROMPT-READING.md) links the specimens that changed our own strategy and shows how we converted prompt differences into testable hypotheses without treating a cross-harness diff as proof.
 
 ### 4. Convert the complaint into one cognitive operation
 
